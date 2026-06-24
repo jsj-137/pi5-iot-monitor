@@ -1,0 +1,18 @@
+Ok aqui actualizare la direccion de IP fija que ponga al servidor de Rasberry pi 5 y pico y despues la camara
+
+RED LOCAL: 192.168.100.0/24
+Router: 192.168.100.1
+
+SERVIDORES:
+  Pi 5 (jmbserver):       192.168.100.11 - jmbserver@pi5-servidor
+  Backup server (futuro): 192.168.100.12 - 
+
+IoT DEVICES:
+  Pi Pico W (sensores):   192.168.100.41 - pico-humedad
+  Pi Pico W #2:           192.168.100.42 - 
+  
+CAMARAS:
+  Camara interior:        192.168.100.21 - camara-interior
+  
+IMPRESORAS:
+  Impresora HP:           192.168.100.31 - 

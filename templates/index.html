@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pi5 IoT - Monitor de Plantas</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f7f0;
+            color: #333;
+            padding: 20px;
+        }
+        header {
+            max-width: 800px;
+            margin: 0 auto 20px auto;
+        }
+        h1 { color: #2d7a2d; margin-bottom: 5px; }
+        .subtitle { color: #666; font-size: 0.9em; }
+        .grid {
+            max-width: 800px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+        .card {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #2d7a2d;
+        }
+        .card h2 { color: #2d7a2d; font-size: 1em; margin-bottom: 12px; }
+        .card p { margin: 6px 0; font-size: 0.95em; }
+        .big-temp { font-size: 2.5em; font-weight: bold; color: #2d7a2d; }
+        #clock { font-size: 1.8em; font-weight: bold; color: #2d7a2d; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🌿 Monitor de Plantas</h1>
+        <p class="subtitle">Surquillo, Lima, Perú — Raspberry Pi 5</p>
+    </header>
+
+    <div style="max-width: 800px; margin: 0 auto 16px auto;">
+    <a href="/about" style="background: #2d7a2d; color: white; padding: 8px 20px; border-radius: 20px; text-decoration: none; font-size: 0.9em;">👤 Sobre el autor</a>
+    </div>
+
+    <div class="grid">
+        <div class="card">
+            <h2>🕐 Hora Local</h2>
+            <div id="clock">--:--:--</div>
+            <p>Lima, UTC-5</p>
+        </div>
+
+        <div class="card" style="grid-column: span 2;">
+            <h2>📍 Ubicación — Surquillo, Lima, Perú</h2>
+            <p><strong>Lat:</strong> -12.1226 | <strong>Lon:</strong> -77.0051</p><br>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1950.4238306886339!2d-77.00508469999998!3d-12.1225738!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c7fc0ee72deb%3A0x9b31cd7957f17da6!2sAv.%20Santiago%20de%20Surco%202175%2C%20Surquillo%2015036!5e0!3m2!1sen!2spe!4v1782251463566!5m2!1sen!2spe" width="100%" height="300" style="border:0; border-radius:8px;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+
+        <div class="card">
+            <h2>🌡️ Clima Actual</h2>
+            <div class="big-temp">{{ weather.temp }}°C</div>
+            <p>{{ weather.description }}</p>
+            <p><strong>Sensación:</strong> {{ weather.feels_like }}°C</p>
+            <p><strong>Humedad:</strong> {{ weather.humidity }}%</p>
+        </div>
+
+        <div class="card">
+            <h2>🌱 Plantas</h2>
+            <p><strong>Monitoreadas:</strong> En construcción...</p>
+            <p><strong>Sensores:</strong> Pi Pico W (próximamente)</p>
+        </div>
+    </div>
+
+    <script>
+        function updateClock() {
+            const now = new Date();
+            const lima = new Date(now.toLocaleString("en-US", {timeZone: "America/Lima"}));
+            const h = String(lima.getHours()).padStart(2, '0');
+            const m = String(lima.getMinutes()).padStart(2, '0');
+            const s = String(lima.getSeconds()).padStart(2, '0');
+            document.getElementById('clock').textContent = h + ':' + m + ':' + s;
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+    </script>
+</body>
+</html>

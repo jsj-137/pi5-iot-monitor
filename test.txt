@@ -1,0 +1,30 @@
+Hola, este es mi primer archivo en Linux
+Estoy aprendiendo terminal
+Hasta ahora, recuerdo los comandos:
+pwd - Print Working Directory- me da la ruta donde estoy trabajando- ver ubicacion actual
+ls - list -me da una lista de lo que se encuentre dentro de la carpeta -listar archivos/carpetas
+ls -a - lista all- me da todo lo que se encuentre dentro. -listar incluyendo archivos ocultos
+uname - Unit name? tal vez?
+. - carpeta actual
+.. - carpeta padre
+mkdir nombre_carpeta - Make Directory -crea una nueva carpeta
+cd - change Directory - te mueve al directorio que escribes - entrar a carpeta
+touch - hace un nuevo archivo y en este caso le pones .txt o .py o etc-
+nano - abre un editor de texto dentro de la terminal para escribri/editar
+hostname -I - me devuelve el ip de la terminal pi5
+-
+--
+---
+To be continued
+Oh todo un tema, tuve que reiniciar el internet y configurar de nuevo todo el tema del router
+Ahora si tengo la clave del router.
+
+Aqui las buenas practicas para nombrar dispositivos en mi red de wifi con ip fijos
+
+192.168.100.1       Router (Siempre aqui)
+192.168.100.10-19   Servidores (tu Pi 5, NAS, etc)
+192.168.100.20-29   Cámaras IP
+192.168.100.30-39   Impresoras
+192.168.100.40-49   Dispositivos IoT (Pi Pico W, sensores)
+192.168.100.50-99   Dispositivos dinámicos (Mac, móvil, etc)
+192.168.100.100+    Reservado

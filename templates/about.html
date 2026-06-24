@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Johan Soto — Sobre mí</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f7f0;
+            color: #333;
+            padding: 20px;
+        }
+        .container { max-width: 800px; margin: 0 auto; }
+        header { margin-bottom: 24px; }
+        h1 { color: #2d7a2d; }
+        .subtitle { color: #666; font-size: 0.9em; margin-top: 4px; }
+        .back { 
+            display: inline-block;
+            margin-bottom: 20px;
+            color: #2d7a2d;
+            text-decoration: none;
+            font-size: 0.9em;
+        }
+        .back:hover { text-decoration: underline; }
+        .profile {
+            background: #fff;
+            border-radius: 8px;
+            border-left: 4px solid #2d7a2d;
+            padding: 30px;
+            display: flex;
+            gap: 30px;
+            align-items: flex-start;
+            margin-bottom: 20px;
+        }
+        .profile img {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+        .profile-text h2 { color: #2d7a2d; margin-bottom: 4px; }
+        .profile-text .role { color: #666; font-size: 0.9em; margin-bottom: 16px; }
+        .profile-text p { line-height: 1.7; margin-bottom: 12px; font-size: 0.95em; }
+        .tags {
+            background: #fff;
+            border-radius: 8px;
+            border-left: 4px solid #2d7a2d;
+            padding: 20px;
+        }
+        .tags h3 { color: #2d7a2d; margin-bottom: 12px; }
+        .tag-list { display: flex; flex-wrap: wrap; gap: 8px; }
+        .tag {
+            background: #f0f7f0;
+            border: 1px solid #2d7a2d;
+            color: #2d7a2d;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="/" class="back">← Volver al Monitor</a>
+        <header>
+            <h1>🌿 Johan Soto</h1>
+            <p class="subtitle">Administrador · Emprendedor · Entusiasta de la Tecnología</p>
+        </header>
+
+        <div class="profile">
+            <img src="/static/14536.jpeg" alt="Johan Soto">
+            <div class="profile-text">
+                <h2>Hola, soy Johan</h2>
+                <p class="role">Lima, Perú · Disponible para proyectos IT</p>
+                <p>Soy un profesional peruano con un recorrido poco convencional que me ha llevado desde las aulas universitarias en Lima hasta las cocinas de Brisbane, los campos de prospección sísmica en la selva peruana y los centros logísticos de Sydney.</p>
+                <p>Estudié Administración en Turismo y luego completé un <strong>Master of Business con mención en Entrepreneurship & Information Systems</strong> en la Universidad de Queensland, Australia — donde descubrí que lo que realmente me apasiona es entender cómo los sistemas, tanto humanos como tecnológicos, pueden trabajar juntos de manera más inteligente.</p>
+                <p>Hoy estoy en Lima, retomando esa pasión. Después de ver de cerca cómo muchas empresas peruanas operan con procesos manuales que podrían automatizarse, decidí que ese es mi nicho: <strong>llevar soluciones tecnológicas reales a negocios que aún no saben que las necesitan.</strong></p>
+                <p>Este servidor — que estás visitando ahora mismo — corre en un Raspberry Pi 5 que monté, configuré y programé desde cero. Es mi laboratorio personal, mi portafolio vivo, y la prueba de que el aprendizaje más poderoso es el que se construye con las manos.</p>
+                <p>Fuera de la tecnología soy curioso por naturaleza: me interesan la filosofía, las artes marciales, la física, el budismo y todo lo que tenga que ver con la polimiatía.</p>
+            </div>
+        </div>
+
+        <div class="tags">
+            <h3>Intereses & Habilidades</h3>
+            <div class="tag-list">
+                <span class="tag">Linux / Raspberry Pi</span>
+                <span class="tag">Python / Flask</span>
+                <span class="tag">Redes & VPN</span>
+                <span class="tag">IoT</span>
+                <span class="tag">Automatización</span>
+                <span class="tag">Gestión de Proyectos</span>
+                <span class="tag">Logística</span>
+                <span class="tag">Information Systems</span>
+                <span class="tag">Emprendimiento</span>
+                <span class="tag">Filosofía</span>
+                <span class="tag">Artes Marciales</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
